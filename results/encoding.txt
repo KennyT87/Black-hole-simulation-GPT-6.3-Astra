@@ -1,0 +1,4 @@
+Finished ['bash', 'finish.sh'] wall seconds 76.184
+Finished ['bash', 'tag.sh'] wall seconds 1.264
+Finished ['bash', 'verify.sh'] wall seconds 9.012
+Finished ['python', 'compare.py', '../work/rebuild'] wall seconds 3.886

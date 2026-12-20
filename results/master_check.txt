@@ -1,0 +1,18 @@
+Pre-encode RGB, 2040 frames, regular 480 x 270 sample per frame.
+Mean fraction of channels at code 255 0.000220905, peak 0.00165638 at frame 1932.
+Mean fraction of samples with RGB all >=250 0.00139488, peak 0.00713735 at frame 1959.
+Mean absolute RGB change in 8-bit codes between neighboring frames, by timestamp.
+ Film seconds    mean     median   maximum    start of peak pair
+  0 –  8        3.0181    2.9742    3.6166      80
+  8 – 20        4.0566    4.1895    5.3461     347
+ 20 – 35        5.9595    5.4523    9.5627    1049
+ 35 – 46        5.8212    5.2965    9.6744    1062
+ 46 – 55        4.4217    4.0507   21.7419    1585
+ 55 – 60        5.4329    5.4648    6.1620    1691
+ 60 – 66        6.0899    5.3558    9.5088    1973
+ 66 – 68        6.0902    7.7332   10.7658    1990
+Frame pairs with mean change <0.1 code values []
+No per-frame luminance matching or optical flow. Motion and changing exposure also contribute.
+Last 16 mean RGB levels [19.345 19.236 19.248 19.131 16.046 10.532  4.644  0.544  0.086  0.086
+  0.088  0.087  0.089  0.088  0.087  0.088]
+Raw master size 12690432000 bytes.

@@ -1,0 +1,3 @@
+5242880 IDs checked, 5242880 positive kernel deposits, 30831149 nonempty volume nodes
+Radial cohorts 640, particles per cohort 8192, mean face-on column 0.701214
+Saturated moments 2578 of 503316480. Particle bytes 335544320. Acceleration cache 503316480 bytes

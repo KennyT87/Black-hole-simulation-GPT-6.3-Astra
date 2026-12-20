@@ -1,0 +1,5 @@
+Optically thin proxy in the disk chart, time average over heating knots
+III annular depth=0.701213756838  area integral=1594.61541796  column-weighted source=1463.70040306  area per cloud=0.00152074376866
+IV  annular depth=0.701213831143  area integral=1594.61514086  column-weighted source=1463.70007488  area per cloud=0.000304148700878
+IV/III face-on area integral 0.999999826226, intrinsic source proxy 0.999999775781
+Excludes relativistic transfer, overlap, resolution, clipping by foreground clouds, and camera grade.

@@ -1,0 +1,7 @@
+Frame 0060 R 41.47197  205761 rays  64810 AA pixels  1.2294s  elapsed 1.2s
+Frame 0410 R 21.59449  236624 rays  89987 AA pixels  1.3304s  elapsed 1.3s
+Frame 0855 R 84.99947  155508 rays  22651 AA pixels  0.3621s  elapsed 0.4s
+Frame 1500 R 17.43525  226598 rays  81865 AA pixels  1.3838s  elapsed 1.4s
+Frame 1584 R 14.49199  228792 rays  83555 AA pixels  1.1435s  elapsed 1.1s
+Frame 1960 R 3.96523  304379 rays  145964 AA pixels  1.3781s  elapsed 1.4s
+Frame 2026 R 1.31225  212934 rays  62558 AA pixels  0.2134s  elapsed 0.2s

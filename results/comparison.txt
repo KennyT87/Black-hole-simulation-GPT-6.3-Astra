@@ -1,0 +1,18 @@
+SHA256 of RGB24 frames regenerated from source
+0060  926edbe24ace3c83d74eb3a2886b79b0fd7e33993ebe89b7610a87db89bb7500
+0410  2a9a1f529d7945b441b422000d913a48d31ad0e4cb8707a5fd7943df4bdd18d0
+0855  fdfaf167da7cc87ea2b8ae37b2192c53da4c03d52f8af035636177e4cd8e2e11
+1500  2892dfe35c74eeeea86ed6d345c54e7f002b0b4f2383c53e568f307698322a72
+1584  431dc867898e29d56a96695437f873157ce8041df9f76ad20cc6901bd0f8aa7c
+1960  9ad9a43d6a441e4736ee9ce6acb7f327134a1d28b670df289a66517eafbc65ae
+2026  5b0b6304bf04b3849dfccc52ed3046c95da3b66753a48468bdee43d32c3bec35
+All seven rerenders match the uncompressed movie frames byte for byte.
+Regenerated still vs decoded clean movie
+Frame   center (s)    RGB MAE (0-255)  PSNR (dB)
+   60       2.0167           1.00748     44.129
+  410      13.6833           1.31760     41.688
+  855      28.5167           1.32158     40.466
+ 1500      50.0167           1.21918     42.198
+ 1584      52.8167           0.81292     45.362
+ 1960      65.3500           1.16260     42.554
+ 2026      67.5500           0.44042     47.419

@@ -1,0 +1,19 @@
+Particle 2871342, frame 60. Continuous point radiance, unfiltered by shutter or PSF.
+T is transmission from the emitter center to the camera, including half-cloud effects.
+g is observed / emitted frequency. L is disk luma before exposure and tone mapping.
+Point quadrature test. Each base interval is split into N parts before its two half-slab steps.
+N        T_A          T_B           T_C            L_A            L_B           L_C
+ 1     0.8200346    0.01979415   0.004002095      1.949928    0.03201697      1.580604 
+ 3     0.8207634    0.02011167    0.00426012      1.800637     0.0320633      1.713735 
+ 6     0.8273172    0.01979828   0.003966328      1.922896     0.0329878      1.831109 
+12     0.8166494    0.01959616    0.00478923       1.91823    0.03617907      1.830161 
+24     0.8094384    0.02008829   0.004265287       1.89406    0.03315109      1.861427 
+48     0.8091459    0.02021829   0.004218393      1.901987    0.03333481      1.899604 
+96     0.8090357    0.02019465   0.004224431      1.903506     0.0333393      1.899486 
+192     0.8089859    0.02021438   0.004226411      1.903781    0.03339332      1.901223 
+384     0.8089825    0.02021661   0.004224575      1.903654    0.03339197      1.901216 
+768     0.8089817    0.02021385   0.004224582      1.903691    0.03338994       1.90125 
+A g=1.019336  T_full=0.80898249 T_without=0.85023671  L_full=1.9036535 L_without=1.6308789  signed change=+0.272775
+B g=0.741491  T_full=0.020216608 T_without=0.021357743  L_full=0.033391967 L_without=0.030355452  signed change=+0.00303652
+C g=0.939605  T_full=0.0042245751 T_without=0.0044287071  L_full=1.9012164 L_without=1.8983985  signed change=+0.00281787
+A particle can obscure hotter gas. The signed change includes emission and foreground attenuation.

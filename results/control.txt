@@ -1,0 +1,42 @@
+id,r,mu,phi0,omega,R,latitude,phi_cam,t_cam,cx,cy,F,roll,pixel
+2872860,9.07606887817383,0.0116666648536921,4.34179019927979,0.0353443920612335,41.4719696044922,0.147705093026161,-0.263386011123657,51.4451933251134,0.0278179664164782,-0.0843495428562164,3.30718803405762,-0.051182746887207,0.00185185181908309
+path,refine,x,y,s,lambda,delay_M,earlier_s,residual
+A,1,541.4644873253,567.1719060790,1.486825999752,0.14686187497401,45.098206888006,0.000000000,2.26e-12
+B,1,1284.5115874104,621.6385205979,4.683097841807,0.61820603394455,68.544126310149,115.482663873,7.62e-13
+C,1,866.2576355140,670.7323867578,8.424081661475,2.05610407637487,81.330184638876,178.460278427,6.15e-14
+A,8,541.4644930224,567.1719195754,1.486825313992,0.14686180911135,45.098200983550,0.000000000,1.71e-13
+B,8,1284.5116125456,621.6385254103,4.683096415172,0.61820580208271,68.544118279657,115.482653401,9.3e-13
+C,8,866.2576274753,670.7323848141,8.424081056146,2.05610388233526,81.330173685754,178.460253560,1.83e-12
+Particle 2872860, frame 60. Continuous point radiance, unfiltered by shutter or PSF.
+T is transmission from the emitter center to the camera, including half-cloud effects.
+g is observed / emitted frequency. L is disk luma before exposure and tone mapping.
+Point quadrature test. Each base interval is split into N parts before its two half-slab steps.
+N        T_A          T_B           T_C            L_A            L_B           L_C
+ 1     0.3199068  4.989449e-07   0.001199195      1.994136    0.04930345     0.2188084 
+ 3     0.3202738  8.290515e-07   0.001384709      2.030546    0.04893227     0.2098432 
+ 6      0.323944  8.340041e-07   0.001411583      2.012908     0.0497393      0.209848 
+12     0.3239707  8.638953e-07   0.001491674      2.015111    0.05028052     0.2275902 
+24     0.3239392  9.444541e-07   0.001473571      2.014945    0.04956746      0.224773 
+48     0.3239854  9.796802e-07   0.001463579      2.014913    0.04961269     0.2112134 
+96     0.3239677  9.972722e-07   0.001452912      2.014892    0.04963322     0.2139359 
+192     0.3239773   9.97437e-07   0.001452124      2.014848    0.04963155      0.214032 
+384     0.3239756  9.973819e-07   0.001452948      2.014854    0.04963071     0.2140847 
+768     0.3239744  9.996204e-07   0.001452663      2.014858    0.04962907      0.214086 
+A g=1.311510  T_full=0.32397559 T_without=0.34348682  L_full=2.0148544 L_without=2.009455  signed change=+0.00539947
+B g=0.678646  T_full=9.973819e-07 T_without=9.973819e-07  L_full=0.049630705 L_without=0.049630705  signed change=+0
+C g=0.932138  T_full=0.0014529484 T_without=0.0014873834  L_full=0.21408471 L_without=0.21409447  signed change=-9.76026e-06
+A particle can obscure hotter gas. The signed change includes emission and foreground attenuation.
+Independent exterior Hamiltonian / DOP853  |  frame 60  |  id 2872860
+ x,y in pixels from top left. D in GM/c³ of Boyer-Lindquist time.
+ Expected hit r,cos(theta),initial azimuth,omega: 9.07606887817383 0.0116666648536921 4.34179019927979 0.0353443920612335
+ Max residual over r, cos(theta), azimuth is in mixed units.
+A x=541.46449302504 y=567.17191957885 Mino=0.146861809095486 D=45.098200982073 earlier=0.000000000 s  residual=2.31e-14  azimuth sweep=83.290 deg
+  vs C++ h/1  displacement=1.46538e-05 px  |D error|=2.90896e-05 s  |relative delay error|=0 s
+  vs C++ h/8  displacement=4.34909e-09 px  |D error|=7.27568e-09 s  |relative delay error|=0 s
+B x=1284.51161255145 y=621.63852541155 Mino=0.618205802026656 D=68.544118277669 earlier=115.482653399 s  residual=8.35e-14  azimuth sweep=229.230 deg
+  vs C++ h/1  displacement=2.55977e-05 px  |D error|=3.95639e-05 s  |relative delay error|=1.04744e-05 s
+  vs C++ h/8  displacement=5.98518e-09 px  |D error|=9.79243e-09 s  |relative delay error|=2.39592e-09 s
+C x=866.25762747400 y=670.73238481525 Mino=2.056103882279128 D=81.330173682531 earlier=178.460253551 s  residual=1.54e-11  azimuth sweep=516.662 deg
+  vs C++ h/1  displacement=8.27134e-06 px  |D error|=5.39654e-05 s  |relative delay error|=2.48757e-05 s
+  vs C++ h/8  displacement=1.73553e-09 px  |D error|=1.58773e-08 s  |relative delay error|=8.71032e-09 s
+Solved for a moving center, without opacity. This checks rays, not pixel RGB or visibility.

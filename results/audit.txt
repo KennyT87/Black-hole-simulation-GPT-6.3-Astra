@@ -1,0 +1,14 @@
+5242880 serialized records, all IDs in sequence, finite parameters, positive widths and opacities.
+5242880 moved after 1 GM/c³, min chart displacement=0.174254637.
+cos(theta) range [-0.071981385,0.071941406]. Largest |Omega - 1/(r^1.5+a)| = 2.26741e-08 /M.
+Integrated log-radius-mean moments, unfiltered particle sums vs decoded cache.
+Opacity first, then kappa times emission coefficient at the 7 heating knots.
+0     0.70121386     0.70123622    relative difference +3.18959e-05
+1     1.94546515     1.94411387    relative difference -0.000694582
+2     1.93855444     1.93792476    relative difference -0.00032482
+3     1.93883161     1.93793399    relative difference -0.000462969
+4     1.93886549     1.93769484    relative difference -0.000603785
+5     1.94328665     1.94226402    relative difference -0.000526235
+6     1.94540189     1.94414022    relative difference -0.000648541
+7     1.94172278     1.94099854    relative difference -0.000372989
+Counts apply to catalog and positive deposits before quantization. No per-cloud visibility claim.

@@ -1,0 +1,25 @@
+Lightfall_IV.mp4
+H.264 / limited-range BT.709 / AAC stereo. Bytes 138917587
+2040 video frames verified, 1920 x 1080 at 30 fps. 68.000 seconds.
+3264000 stereo samples at 48 kHz. Decoded peak -1.82 dBFS.
+Still frame pairs at [2036, 2037]
+Frames with strongest change [1585 1586 1583 1996 1997 1582 1995 1989 1990 1999 1987 1986] [23.74 13.37 12.64  9.02  8.9   8.85  8.76  8.62  8.62  8.57  8.51  8.5 ]
+1 second mean luma [20.5 43.8 42.7 41.  38.8 36.9 35.8 34.7 32.9 33.2 37.8 41.6 46.1 47.4
+ 48.  50.5 53.  56.4 58.  57.7 55.9 52.4 47.5 40.1 31.4 24.6 20.7 18.8
+ 18.2 19.5 23.  29.  36.3 43.1 49.4 56.  60.  62.1 63.7 65.  64.1 60.7
+ 57.8 55.6 53.7 51.2 48.5 42.3 36.  43.5 58.2 63.7 71.6 54.7 61.  63.7
+ 67.6 76.8 82.7 87.7 88.8 83.6 78.9 79.8 76.2 74.9 56.3 16. ]
+Lightfall_IV_Physics.mp4
+H.264 / limited-range BT.709 / AAC stereo. Bytes 128612441
+2040 video frames verified, 1920 x 1080 at 30 fps. 68.000 seconds.
+3264000 stereo samples at 48 kHz. Decoded peak -1.82 dBFS.
+Still frame pairs at [2037, 2038]
+Frames with strongest change [1585 1583 1586 1582 1996 1997 1995 1990 1989 1999 1987 1986] [20.92 12.15 12.08  9.06  9.01  8.91  8.75  8.62  8.62  8.57  8.5   8.49]
+1 second mean luma [20.5 39.  37.2 36.8 35.7 34.4 35.2 32.4 30.  30.6 35.4 39.9 45.4 47.2
+ 47.7 50.4 52.9 56.  57.6 57.6 54.2 50.4 45.7 38.9 30.7 24.4 18.8 15.7
+ 16.8 19.2 23.2 29.1 36.2 42.3 47.7 52.8 55.5 57.2 61.3 63.3 59.7 56.8
+ 54.4 52.5 51.1 51.  44.9 38.5 33.5 40.1 54.1 60.9 68.4 48.4 57.5 61.3
+ 63.1 70.6 82.5 80.4 79.5 75.6 73.9 75.3 76.1 74.9 56.3 16. ]
+FLAC 24 bit / 48,000 Hz / stereo, 3264000 samples per channel. Maximum error vs float master 1.1894735507667065e-07
+Stereo channel correlation 0.45189. Peak -1.851 dBFS, RMS -13.892 dBFS.
+Both AAC streams agree, SHA-256 of ADTS 1ba73fd37880e36d26e43d7636f5afbdfcaf14e875b2cd22b8c9e1e71a4c1e38

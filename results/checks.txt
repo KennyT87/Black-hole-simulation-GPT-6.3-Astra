@@ -1,0 +1,31 @@
+Lightfall IV  |  trajectory validation  |  double precision
+GM/c^2 1476625.03805012 km   GM/c^3 4.9254909476 s
+             formula / root solve / absolute difference   [GM/c^2]
+    outer r+   1.312249899920  1.312249899920  0.0000e+00
+prograde ISCO   1.937237878140  1.937237878140  8.8818e-16
+    photon +   1.386280528463  1.386280528463  2.2204e-16
+    photon -   3.955347317673  3.955347317673  4.4409e-16
+Horizon 1937701.058 km   ISCO 2860573.956 km   equatorial static limit 2.000000 M
+ISCO period (distant clock) 112.8460567 s, Omega 0.2742477074 /M
+Infall proper duration 47.65511496 s, boost E=1, Lz=Q=0
+Observer   60.000 film s, r= 8.00000000   E=1.00000000  Lz= 9.374e-11  norm=-1.000000000
+Observer   63.000 film s, r= 5.91856943   E=1.00000000  Lz= 1.016e-10  norm=-1.000000000
+Observer   66.000 film s, r= 3.32844036   E=1.00000000  Lz=-2.436e-11  norm=-1.000000000
+Observer   67.300 film s, r= 1.74127033   E=1.00000000  Lz=-2.598e-11  norm=-1.000000000
+Observer   67.550 film s, r= 1.31224990   E=1.00000000  Lz=-4.157e-11  norm=-1.000000000
+Observer   67.640 film s, r= 1.12741994   E=1.00000000  Lz=-5.471e-11  norm=-1.000000000
+Observer   67.710 film s, r= 0.96259511   E=1.00000000  Lz=-7.140e-11  norm=-1.000000000
+Max observer absolute error 1.94971e-10
+Invariant checks (13 rays, up to 6.56 scaled Mino units per ray)
+Refine   samples     max|dE|      max|dLz|     max|dQ|      max|gkk|    max|gkk|/sum  max||n|²-1|
+1          520     7.82261e-08  3.49046e-06  2.20630e-04  4.31508e-05  9.88900e-07  1.58970e-07
+2          520     1.34540e-08  9.44082e-08  5.94393e-06  3.00603e-06  2.70179e-08  5.37726e-09
+4          520     1.34579e-08  2.83969e-08  1.26403e-07  1.07048e-06  6.98130e-10  1.93449e-10
+8          520     1.34626e-08  2.84097e-08  1.09035e-08  1.07051e-06  2.38737e-11  9.31377e-12
+Endpoint errors for frame 60, x=631.25 y=382.75. Reference step h/64
+h/1   max(|du|,|dn_i|)=7.699494e-07  |dV|=4.499691e-07 M  ratio 0.0000
+h/2   max(|du|,|dn_i|)=4.868400e-08  |dV|=1.941386e-08 M  ratio 15.8152
+h/4   max(|du|,|dn_i|)=3.058998e-09  |dV|=9.524683e-10 M  ratio 15.9150
+h/8   max(|du|,|dn_i|)=1.916329e-10  |dV|=5.081802e-11 M  ratio 15.9628
+a=0 test   r+=2  r_ph=3  ISCO=6    max|du|=2.346861e-08   max|dn_i|=9.644988e-07   |drag|=0.000000e+00
+Checks passed. Errors describe these samples only.

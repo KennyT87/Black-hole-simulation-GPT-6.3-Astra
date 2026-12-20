@@ -1,0 +1,14 @@
+Independent exterior Hamiltonian / DOP853  |  frame 60  |  id 2871342
+ x,y in pixels from top left. D in GM/c³ of Boyer-Lindquist time.
+ Expected hit r,cos(theta),initial azimuth,omega: 9.07606887817383 0.015917282551527 3.17712736129761 0.0353443920612335
+ Max residual over r, cos(theta), azimuth is in mixed units.
+A x=785.75832994046 y=359.31993681962 Mino=0.432842827451165 D=58.995783566384 earlier=0.000000000 s  residual=2.5e-15  azimuth sweep=178.164 deg
+  vs C++ h/1  displacement=0.000160895 px  |D error|=3.13434e-05 s  |relative delay error|=0 s
+  vs C++ h/8  displacement=3.95022e-08 px  |D error|=7.80078e-09 s  |relative delay error|=0 s
+B x=1142.58741601569 y=857.92202185308 Mino=0.456772283613084 D=62.007479543313 earlier=14.834081271 s  residual=2.56e-13  azimuth sweep=175.737 deg
+  vs C++ h/1  displacement=9.64781e-05 px  |D error|=3.25556e-05 s  |relative delay error|=1.21259e-06 s
+  vs C++ h/8  displacement=2.38001e-08 px  |D error|=8.01367e-09 s  |relative delay error|=5.89687e-10 s
+C x=860.07832184596 y=621.81132111766 Mino=2.484181200330783 D=84.633855550641 earlier=126.280091473 s  residual=5.93e-13  azimuth sweep=590.083 deg
+  vs C++ h/1  displacement=1.03158e-05 px  |D error|=6.97036e-05 s  |relative delay error|=3.83606e-05 s
+  vs C++ h/8  displacement=1.69683e-09 px  |D error|=1.9361e-08 s  |relative delay error|=1.15671e-08 s
+Solved for a moving center, without opacity. This checks rays, not pixel RGB or visibility.

@@ -1,0 +1,17 @@
+5242880 IDs checked, 5242880 positive kernel deposits, 30831149 nonempty volume nodes
+Radial cohorts 640, particles per cohort 8192, mean face-on column 0.701214
+Saturated moments 2578 of 503316480. Particle bytes 335544320. Acceleration cache 503316480 bytes
+Frame 0060 R 41.47197  205761 rays  64810 AA pixels  6.3933s  elapsed 6.4s
+Frame 0410 R 21.59449  236624 rays  89987 AA pixels  6.2614s  elapsed 6.3s
+Frame 0855 R 84.99947  155508 rays  22651 AA pixels  1.5016s  elapsed 1.5s
+Frame 1500 R 17.43525  226598 rays  81865 AA pixels  6.7557s  elapsed 6.8s
+Frame 1584 R 14.49199  228792 rays  83555 AA pixels  5.2861s  elapsed 5.3s
+Frame 1960 R 3.96523  304379 rays  145964 AA pixels  7.3649s  elapsed 7.4s
+Frame 2026 R 1.31225  212934 rays  62558 AA pixels  1.2186s  elapsed 1.2s
+bbad6b7aa8a90728b3308d6ba5af95be6d59aee8d3d7b7689c59f0999da7ae6f  stars.raw
+62aeab907ceff89c570cc0ce5b251336216363078eb7d40e0dc8e6513ca08018  particles.bin
+d5e1dffda895c1802807e61d667819702c51052e6fd941d77949afa0af489358  volume.bin
+particles.bin byte identical
+stars.raw byte identical
+volume.bin byte identical
+Seven regenerated PPMs match initial benchmark stills.
